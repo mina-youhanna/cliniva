@@ -1,0 +1,95 @@
+<aside class="sidebar" (mouseenter)="onMouseEnter()" (mouseleave)="onMouseLeave()"
+       [class.expanded]="isExpanded">
+  <div class="sidebar-header" *ngIf="isExpanded">
+    <div class="user-profile">
+      <img src="https://via.placeholder.com/80?text=SS" alt="User" class="profile-image">
+      <h4 class="profile-name">Sarah Smith</h4>
+      <p class="profile-role">ADMIN</p>
+    </div>
+  </div>
+
+  <div class="sidebar-scroll">
+    <div class="menu-section" *ngIf="isExpanded">
+      <h6 class="section-title">MAIN</h6>
+    </div>
+    <div class="sidebar-menu">
+      <a routerLink="/dashboard" routerLinkActive="active" class="menu-item" [title]="translate('sidebar.dashboard')">
+        <i class="bi bi-grid"></i>
+        <span class="menu-text" *ngIf="isExpanded">{{ translate('sidebar.dashboard') }}</span>
+      </a>
+
+      <a routerLink="/login" routerLinkActive="active" class="menu-item" [title]="translate('auth.login')">
+        <i class="bi bi-box-arrow-in-right"></i>
+        <span class="menu-text" *ngIf="isExpanded">{{ translate('auth.login') }}</span>
+      </a>
+
+      <a routerLink="/register" routerLinkActive="active" class="menu-item" [title]="translate('auth.register')">
+        <i class="bi bi-person-plus"></i>
+        <span class="menu-text" *ngIf="isExpanded">{{ translate('auth.register') }}</span>
+      </a>
+
+      <a routerLink="/appointments" routerLinkActive="active" class="menu-item" [title]="translate('sidebar.appointments')">
+        <i class="bi bi-calendar-event"></i>
+        <span class="menu-text" *ngIf="isExpanded">{{ translate('sidebar.appointments') }}</span>
+      </a>
+
+      <a routerLink="/doctors" routerLinkActive="active" class="menu-item" [title]="translate('sidebar.doctors')">
+        <i class="bi bi-people-fill"></i>
+        <span class="menu-text" *ngIf="isExpanded">{{ translate('sidebar.doctors') }}</span>
+      </a>
+
+      <a href="#" class="menu-item" [title]="translate('sidebar.staff')">
+        <i class="bi bi-person-badge"></i>
+        <span class="menu-text" *ngIf="isExpanded">{{ translate('sidebar.staff') }}</span>
+        <i class="bi bi-plus menu-toggle-icon" *ngIf="isExpanded"></i>
+      </a>
+
+      <a href="#" class="menu-item" [title]="translate('sidebar.patients')">
+        <i class="bi bi-person-heart"></i>
+        <span class="menu-text" *ngIf="isExpanded">{{ translate('sidebar.patients') }}</span>
+      </a>
+
+      <a href="#" class="menu-item" [title]="translate('sidebar.roomAllotment')">
+        <i class="bi bi-hospital-fill"></i>
+        <span class="menu-text" *ngIf="isExpanded">{{ translate('sidebar.roomAllotment') }}</span>
+      </a>
+
+      <a href="#" class="menu-item" [title]="translate('sidebar.records')">
+        <i class="bi bi-file-medical"></i>
+        <span class="menu-text" *ngIf="isExpanded">{{ translate('sidebar.records') }}</span>
+      </a>
+
+      <a href="#" class="menu-item" [title]="translate('sidebar.ambulance')">
+        <i class="bi bi-truck"></i>
+        <span class="menu-text" *ngIf="isExpanded">{{ translate('sidebar.ambulance') }}</span>
+      </a>
+
+      <a href="#" class="menu-item" [title]="translate('sidebar.pharmacy')">
+        <i class="bi bi-capsule"></i>
+        <span class="menu-text" *ngIf="isExpanded">{{ translate('sidebar.pharmacy') }}</span>
+      </a>
+
+      <a href="#" class="menu-item" [title]="translate('sidebar.bloodBank')">
+        <i class="bi bi-droplet-fill"></i>
+        <span class="menu-text" *ngIf="isExpanded">{{ translate('sidebar.bloodBank') }}</span>
+      </a>
+
+      <a href="#" class="menu-item" [title]="translate('sidebar.accounts')">
+        <i class="bi bi-cash-coin"></i>
+        <span class="menu-text" *ngIf="isExpanded">{{ translate('sidebar.accounts') }}</span>
+      </a>
+
+      <a href="#" class="menu-item" [title]="translate('sidebar.departments')">
+        <i class="bi bi-diagram-3"></i>
+        <span class="menu-text" *ngIf="isExpanded">{{ translate('sidebar.departments') }}</span>
+      </a>
+    </div>
+  </div>
+
+  <div class="sidebar-footer">
+    <button class="logout-btn">
+      <i class="bi bi-power"></i>
+      <span class="menu-text" *ngIf="isExpanded">{{ translate('auth.logout') }}</span>
+    </button>
+  </div>
+</aside>
